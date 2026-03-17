@@ -149,3 +149,104 @@ export async function getDesignImages(design) {
   inFlight.set(inflightKey, promise);
   return promise;
 }
+
+// ---------------------------
+// Generic Unsplash search API
+// ---------------------------
+
+function lsKeyForSearch(query, page, perPage) {
+  const q = String(query || "").trim().toLowerCase();
+  return `unsplash_search_${encodeURIComponent(q)}_${page}_${perPage}`;
+}
+
+function readCachedSearch(query, page, perPage) {
+  try {
+    const raw = localStorage.getItem(lsKeyForSearch(query, page, perPage));
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    if (!parsed || typeof parsed !== "object") return null;
+    const { ts, payload } = parsed;
+    if (typeof ts !== "number") return null;
+    if (Date.now() - ts > UNSPLASH_CACHE_TTL_MS) return null;
+    if (!payload || typeof payload !== "object") return null;
+    return payload;
+  } catch {
+    return null;
+  }
+}
+
+function writeCachedSearch(query, page, perPage, payload) {
+  try {
+    localStorage.setItem(
+      lsKeyForSearch(query, page, perPage),
+      JSON.stringify({ ts: Date.now(), payload })
+    );
+  } catch {
+    // ignore
+  }
+}
+
+/**
+ * Search Unsplash photos with pagination.
+ * Uses `data.results` and returns a normalized payload.
+ */
+export async function searchUnsplashPhotos(query, page = 1, perPage = 12) {
+  const q = String(query || "").trim();
+  if (!q) {
+    return { results: [], total: 0, totalPages: 0, page };
+  }
+
+  const cached = readCachedSearch(q, page, perPage);
+  if (cached) return cached;
+
+  const inflightKey = lsKeyForSearch(q, page, perPage);
+  if (inFlight.has(inflightKey)) return inFlight.get(inflightKey);
+
+  const promise = (async () => {
+    if (!UNSPLASH_ACCESS_KEY || UNSPLASH_ACCESS_KEY === "YOUR_ACCESS_KEY_HERE") {
+      throw new Error("Unsplash Access Key is missing in src/config.js");
+    }
+
+    const url = new URL(UNSPLASH_URL);
+    url.searchParams.set("query", q);
+    url.searchParams.set("page", String(page));
+    url.searchParams.set("per_page", String(perPage));
+    url.searchParams.set("orientation", "landscape");
+    url.searchParams.set("client_id", UNSPLASH_ACCESS_KEY);
+
+    const res = await fetch(url.toString());
+    if (!res.ok) throw new Error(`Unsplash error (${res.status})`);
+    const data = await res.json();
+
+    const results = Array.isArray(data?.results) ? data.results : [];
+    const normalized = results
+      .map((img) => ({
+        id: img?.id,
+        alt: img?.alt_description || img?.description || "Unsplash photo",
+        small: img?.urls?.small,
+        regular: img?.urls?.regular,
+        authorName: img?.user?.name || "",
+        authorUrl: img?.user?.links?.html || "",
+      }))
+      .filter((x) => x.id && x.small && x.regular);
+
+    const payload = {
+      results: normalized,
+      total: Number(data?.total || 0),
+      totalPages: Number(data?.total_pages || 0),
+      page,
+      perPage,
+      query: q,
+    };
+
+    writeCachedSearch(q, page, perPage, payload);
+    return payload;
+  })();
+
+  inFlight.set(inflightKey, promise);
+  try {
+    return await promise;
+  } finally {
+    inFlight.delete(inflightKey);
+  }
+}

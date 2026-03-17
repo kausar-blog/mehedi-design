@@ -1,4 +1,4 @@
-import { fetchDesigns, getDesignImages } from "./api.js";
+import { fetchDesigns, getDesignImages, searchUnsplashPhotos } from "./api.js";
 import { onRouteChange, navigate } from "./router.js";
 import {
   addRecent,
@@ -22,7 +22,9 @@ import {
   pickRelated,
   renderActiveNav,
   renderSkeletonCards,
+  renderSpinner,
   toast,
+  unsplashPhotoCard,
 } from "./ui.js";
 
 const appEl = document.getElementById("app");
@@ -42,6 +44,15 @@ const uiState = {
     sort: "newest",
     pageSize: 12,
     page: 1,
+  },
+  unsplash: {
+    query: "mehndi hand design",
+    page: 1,
+    perPage: 12,
+    items: [],
+    totalPages: 0,
+    loading: false,
+    error: "",
   },
 };
 
@@ -172,6 +183,150 @@ function viewHeader(title, subtitle, rightHtml = "") {
       ${rightHtml ? `<div class="shrink-0">${rightHtml}</div>` : ""}
     </div>
   `;
+}
+
+function renderUnsplashSearchView() {
+  const s = uiState.unsplash;
+  const hasMore = s.totalPages ? s.page < s.totalPages : true;
+
+  setHtml(`
+    ${viewHeader(
+      "Unsplash images",
+      "Search mehendi/henna hand design photos and load more without refreshing."
+    )}
+
+    <div class="grid gap-3 rounded-3xl border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-950 md:grid-cols-12">
+      <div class="md:col-span-9">
+        <label class="text-xs font-semibold text-slate-600 dark:text-slate-400">Search</label>
+        <input
+          id="unsplashQuery"
+          value="${escapeHtml(s.query)}"
+          placeholder="e.g., floral mehndi front hand"
+          class="mt-1 w-full rounded-2xl border border-slate-200 bg-white px-4 py-2.5 text-sm outline-none ring-rose-500/20 focus:ring-4 dark:border-slate-800 dark:bg-slate-950"
+        />
+      </div>
+      <div class="md:col-span-3 md:flex md:items-end">
+        <button
+          id="unsplashSearchBtn"
+          class="mt-6 w-full rounded-2xl bg-rose-600 px-5 py-3 text-sm font-semibold text-white hover:bg-rose-500 md:mt-0"
+        >
+          Search
+        </button>
+      </div>
+      <div class="md:col-span-12">
+        <div class="text-xs text-slate-600 dark:text-slate-400">
+          Tip: Try “arabic mehndi back hand”, “bridal henna hands”, “minimal mehndi fingers”.
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-6">
+      ${
+        s.error
+          ? emptyState(
+              "Could not load images",
+              s.error,
+              `<button id="unsplashRetryBtn" class="rounded-2xl bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white hover:bg-slate-800 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-100">Retry</button>`
+            )
+          : s.loading && s.items.length === 0
+            ? renderSpinner("Fetching images…")
+            : s.items.length === 0
+              ? emptyState(
+                  "No images yet",
+                  "Search to fetch images from Unsplash.",
+                  `<button id="unsplashStartBtn" class="rounded-2xl bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white hover:bg-slate-800 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-100">Search now</button>`
+                )
+              : `
+                <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+                  ${s.items.map((p) => unsplashPhotoCard(p)).join("")}
+                </div>
+              `
+      }
+    </div>
+
+    ${
+      s.items.length
+        ? `
+      <div class="mt-8 flex items-center justify-between gap-3">
+        <div class="text-sm text-slate-600 dark:text-slate-400">
+          Page <span class="font-semibold text-slate-900 dark:text-slate-100">${s.page}</span>
+          ${s.totalPages ? `of ${s.totalPages}` : ""}
+        </div>
+        ${
+          hasMore
+            ? `<button id="unsplashLoadMoreBtn" class="rounded-2xl bg-slate-900 px-5 py-3 text-sm font-semibold text-white hover:bg-slate-800 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-100">
+                ${s.loading ? "Loading…" : "Load more"}
+              </button>`
+            : `<div class="text-sm font-semibold text-slate-600 dark:text-slate-400">End of results</div>`
+        }
+      </div>
+      `
+        : ""
+    }
+  `);
+
+  const input = document.getElementById("unsplashQuery");
+  const searchBtn = document.getElementById("unsplashSearchBtn");
+  const loadMoreBtn = document.getElementById("unsplashLoadMoreBtn");
+
+  const doSearch = async ({ reset } = { reset: true }) => {
+    const q = (input?.value || "").trim();
+    if (!q) {
+      toast("Please enter a search term", "info");
+      return;
+    }
+    if (reset) {
+      uiState.unsplash.items = [];
+      uiState.unsplash.page = 1;
+      uiState.unsplash.totalPages = 0;
+    }
+    uiState.unsplash.query = q;
+    await fetchUnsplashPage();
+  };
+
+  searchBtn?.addEventListener("click", () => doSearch({ reset: true }));
+  input?.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") doSearch({ reset: true });
+  });
+
+  loadMoreBtn?.addEventListener("click", async () => {
+    if (uiState.unsplash.loading) return;
+    uiState.unsplash.page += 1;
+    await fetchUnsplashPage({ append: true });
+  });
+
+  document.getElementById("unsplashRetryBtn")?.addEventListener("click", async () => {
+    await fetchUnsplashPage({ append: uiState.unsplash.items.length > 0 });
+  });
+  document.getElementById("unsplashStartBtn")?.addEventListener("click", () => doSearch({ reset: true }));
+}
+
+async function fetchUnsplashPage({ append = false } = {}) {
+  const s = uiState.unsplash;
+  const q = String(s.query || "").trim();
+  if (!q) return;
+
+  s.loading = true;
+  s.error = "";
+  renderUnsplashSearchView();
+
+  try {
+    const payload = await searchUnsplashPhotos(q, s.page, s.perPage);
+    const results = payload.results || [];
+    s.totalPages = payload.totalPages || 0;
+    s.items = append ? [...s.items, ...results] : results;
+
+    if (s.items.length === 0) {
+      toast("No images found for that search", "info");
+    }
+  } catch (e) {
+    s.error =
+      e?.message ||
+      "Something went wrong while contacting Unsplash. Please try again.";
+  } finally {
+    s.loading = false;
+    renderUnsplashSearchView();
+  }
 }
 
 function homeStats(designs) {
@@ -939,6 +1094,15 @@ async function renderRoute({ path, params }) {
 
   if (path === "about") {
     renderAbout();
+    return;
+  }
+
+  if (path === "images") {
+    renderUnsplashSearchView();
+    // Auto-fetch first time so the page isn't empty
+    if (uiState.unsplash.items.length === 0 && !uiState.unsplash.loading) {
+      await fetchUnsplashPage({ append: false });
+    }
     return;
   }
 

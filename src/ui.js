@@ -103,6 +103,46 @@ export function renderSkeletonCards(count = 8) {
   )}</div>`;
 }
 
+export function renderSpinner(label = "Loading…") {
+  return `
+    <div class="flex items-center justify-center gap-3 py-10">
+      <div class="h-6 w-6 animate-spin rounded-full border-2 border-slate-300 border-t-slate-900 dark:border-slate-700 dark:border-t-white"></div>
+      <div class="text-sm font-semibold text-slate-700 dark:text-slate-200">${escapeHtml(
+        label
+      )}</div>
+    </div>
+  `;
+}
+
+export function unsplashPhotoCard(photo) {
+  return `
+    <figure class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-soft dark:border-slate-800 dark:bg-slate-950">
+      <div class="aspect-[4/3] w-full overflow-hidden bg-slate-100 dark:bg-slate-900">
+        <img
+          src="${escapeHtml(photo.small)}"
+          alt="${escapeHtml(photo.alt || "Mehendi image")}"
+          class="h-full w-full object-cover transition duration-300 group-hover:scale-[1.03]"
+          loading="lazy"
+        />
+      </div>
+      <figcaption class="p-4">
+        <div class="line-clamp-2 text-sm font-semibold">${escapeHtml(
+          photo.alt || "Mehendi image"
+        )}</div>
+        ${
+          photo.authorName
+            ? `<a class="mt-2 inline-flex text-xs font-semibold text-rose-600 hover:underline" href="${escapeHtml(
+                photo.authorUrl || "#"
+              )}" target="_blank" rel="noreferrer">Photo by ${escapeHtml(
+                photo.authorName
+              )}</a>`
+            : `<div class="mt-2 text-xs text-slate-600 dark:text-slate-400">Unsplash</div>`
+        }
+      </figcaption>
+    </figure>
+  `;
+}
+
 export function emptyState(title, subtitle, actionHtml = "") {
   return `
     <div class="rounded-3xl border border-slate-200 bg-white p-8 text-center shadow-sm dark:border-slate-800 dark:bg-slate-950">
