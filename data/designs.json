@@ -1,0 +1,602 @@
+[
+  {
+    "id": "1",
+    "title": "Floral Vines Front Hand",
+    "handSide": "front",
+    "difficulty": "easy",
+    "style": "floral",
+    "occasion": ["eid", "casual"],
+    "timeMinutes": 18,
+    "image": "https://images.unsplash.com/photo-1624504761718-be4d634f4624?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,floral,vine,pattern,front-hand",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,floral,leafy,design,front-hand",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,flower,vine,minimal,front-hand"
+    ],
+    "description": "A light floral vine pattern with clean spacing—perfect for quick occasions.",
+    "tags": ["floral", "vine", "minimal", "easy"],
+    "createdAt": "2026-02-20T10:00:00.000Z",
+    "views": 1020,
+    "likes": 214
+  },
+  {
+    "id": "2",
+    "title": "Arabic Bold Trails Back Hand",
+    "handSide": "back",
+    "difficulty": "easy",
+    "style": "arabic",
+    "occasion": ["party", "festival"],
+    "timeMinutes": 22,
+    "image": "https://source.unsplash.com/900x675/?arabic-mehndi,henna,hand,back-hand,bold,trail",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?arabic-henna,hand,back-hand,leafy,trail,pattern",
+      "https://source.unsplash.com/900x675/?mehndi,arabic,henna,hand,back-hand,bold,design",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,arabic,back-hand,leaf,flow"
+    ],
+    "description": "Bold Arabic trails with leafy strokes for a clean back-hand look.",
+    "tags": ["arabic", "bold", "leafy", "quick"],
+    "createdAt": "2026-02-18T10:00:00.000Z",
+    "views": 1410,
+    "likes": 305
+  },
+  {
+    "id": "3",
+    "title": "Minimal Finger Bands Front Hand",
+    "handSide": "front",
+    "difficulty": "easy",
+    "style": "minimal",
+    "occasion": ["casual", "party"],
+    "timeMinutes": 12,
+    "image": "https://source.unsplash.com/900x675/?minimal-mehndi,henna,hand,front-hand,finger,bands",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,front-hand,finger,band,minimal",
+      "https://source.unsplash.com/900x675/?henna,hand,front-hand,minimal,finger,dots,design",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,finger,lines,minimal,front-hand"
+    ],
+    "description": "Simple finger bands with tiny dots—minimal, modern, and very fast.",
+    "tags": ["minimal", "finger", "bands", "dots"],
+    "createdAt": "2026-02-12T10:00:00.000Z",
+    "views": 880,
+    "likes": 190
+  },
+  {
+    "id": "4",
+    "title": "Indo-Arabic Mandala Front Hand",
+    "handSide": "front",
+    "difficulty": "medium",
+    "style": "indo-arabic",
+    "occasion": ["eid", "festival"],
+    "timeMinutes": 35,
+    "image": "https://source.unsplash.com/900x675/?indo-arabic-mehndi,henna,hand,front-hand,mandala",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,front-hand,mandala,fusion,pattern",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,mandala,front-hand,indo-arabic,design",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,front-hand,mandala,detail,festival"
+    ],
+    "description": "A balanced mandala with Indo-Arabic fusion elements and soft shading.",
+    "tags": ["indo-arabic", "mandala", "fusion", "festival"],
+    "createdAt": "2026-02-08T10:00:00.000Z",
+    "views": 1650,
+    "likes": 412
+  },
+  {
+    "id": "5",
+    "title": "Geometric Grid Back Hand",
+    "handSide": "back",
+    "difficulty": "medium",
+    "style": "geometric",
+    "occasion": ["party", "casual"],
+    "timeMinutes": 28,
+    "image": "https://source.unsplash.com/900x675/?geometric-henna,mehndi,hand,back-hand,grid,pattern",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?henna,hand,back-hand,geometric,lines,grid,design",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,back-hand,geometric,pattern,modern",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,back-hand,geometric,negative-space,grid"
+    ],
+    "description": "Modern geometric grid with clean lines and negative space highlights.",
+    "tags": ["geometric", "grid", "modern", "lines"],
+    "createdAt": "2026-02-05T10:00:00.000Z",
+    "views": 990,
+    "likes": 233
+  },
+  {
+    "id": "6",
+    "title": "Bridal Dense Fill Front Hand",
+    "handSide": "front",
+    "difficulty": "hard",
+    "style": "bridal",
+    "occasion": ["wedding"],
+    "timeMinutes": 75,
+    "image": "https://source.unsplash.com/900x675/?bridal-henna,mehndi,hand,front-hand,traditional,intricate",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,front-hand,bridal,dense,design",
+      "https://source.unsplash.com/900x675/?henna,bridal,hand,front-hand,intricate,pattern,wedding",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,front-hand,bridal,traditional,detail"
+    ],
+    "description": "Classic bridal density with layered motifs and intricate fillers.",
+    "tags": ["bridal", "dense", "traditional", "intricate"],
+    "createdAt": "2026-01-28T10:00:00.000Z",
+    "views": 3120,
+    "likes": 980
+  },
+  {
+    "id": "7",
+    "title": "Paisley Flow Back Hand",
+    "handSide": "back",
+    "difficulty": "medium",
+    "style": "traditional",
+    "occasion": ["eid", "festival"],
+    "timeMinutes": 40,
+    "image": "https://source.unsplash.com/900x675/?paisley-mehndi,henna,hand,back-hand,traditional,pattern",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?henna,hand,back-hand,paisley,traditional,dots,design",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,back-hand,paisley,flow,festival",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,paisley,back-hand,classic,pattern"
+    ],
+    "description": "Elegant paisley flow with a central spine and subtle dot shading.",
+    "tags": ["paisley", "traditional", "flow", "dots"],
+    "createdAt": "2026-01-25T10:00:00.000Z",
+    "views": 1780,
+    "likes": 401
+  },
+  {
+    "id": "8",
+    "title": "Half-Hand Floral Bracelet Front",
+    "handSide": "front",
+    "difficulty": "easy",
+    "style": "floral",
+    "occasion": ["party", "casual"],
+    "timeMinutes": 16,
+    "image": "https://source.unsplash.com/900x675/?mehndi,henna,hand,front-hand,floral,bracelet",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?henna,hand,front-hand,floral,bracelet,band,design",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,front-hand,floral,wrist,pattern",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,front-hand,flower,half-hand,bracelet"
+    ],
+    "description": "A bracelet-style floral band with a clean half-hand composition.",
+    "tags": ["floral", "bracelet", "half-hand", "simple"],
+    "createdAt": "2026-01-22T10:00:00.000Z",
+    "views": 940,
+    "likes": 216
+  },
+  {
+    "id": "9",
+    "title": "Lotus Center Mandala Back Hand",
+    "handSide": "back",
+    "difficulty": "medium",
+    "style": "floral",
+    "occasion": ["festival", "party"],
+    "timeMinutes": 34,
+    "image": "https://source.unsplash.com/900x675/?lotus-henna,mehndi,hand,back-hand,mandala,floral",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,back-hand,lotus,mandala,design",
+      "https://source.unsplash.com/900x675/?henna,hand,back-hand,floral,lotus,pattern,symmetric",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,back-hand,mandala,lotus,detail"
+    ],
+    "description": "Lotus mandala center with symmetric petals and airy fingertips.",
+    "tags": ["lotus", "mandala", "floral", "symmetric"],
+    "createdAt": "2026-01-18T10:00:00.000Z",
+    "views": 1520,
+    "likes": 365
+  },
+  {
+    "id": "10",
+    "title": "Arabic Diagonal Leaves Front Hand",
+    "handSide": "front",
+    "difficulty": "easy",
+    "style": "arabic",
+    "occasion": ["eid", "party"],
+    "timeMinutes": 20,
+    "image": "https://source.unsplash.com/900x675/?arabic-mehndi,henna,hand,front-hand,leaves,diagonal",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?henna,hand,front-hand,arabic,leaf,trail,pattern",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,front-hand,arabic,diagonal,design",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,front-hand,leaves,arabic,flow"
+    ],
+    "description": "Diagonal leafy trail with Arabic-inspired strokes and bold endpoints.",
+    "tags": ["arabic", "leaves", "diagonal", "quick"],
+    "createdAt": "2026-01-12T10:00:00.000Z",
+    "views": 1210,
+    "likes": 287
+  },
+  {
+    "id": "11",
+    "title": "Peacock Motif Back Hand",
+    "handSide": "back",
+    "difficulty": "hard",
+    "style": "traditional",
+    "occasion": ["wedding", "festival"],
+    "timeMinutes": 62,
+    "image": "https://source.unsplash.com/900x675/?mehndi,henna,hand,back-hand,peacock,traditional",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?henna,hand,back-hand,peacock,motif,intricate,design",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,back-hand,traditional,peacock,pattern",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,peacock,back-hand,detail,festival"
+    ],
+    "description": "A statement peacock motif with layered feathers and fine fillers.",
+    "tags": ["peacock", "traditional", "statement", "intricate"],
+    "createdAt": "2026-01-08T10:00:00.000Z",
+    "views": 2440,
+    "likes": 720
+  },
+  {
+    "id": "12",
+    "title": "Modern Negative Space Front Hand",
+    "handSide": "front",
+    "difficulty": "medium",
+    "style": "minimal",
+    "occasion": ["party", "casual"],
+    "timeMinutes": 26,
+    "image": "https://source.unsplash.com/900x675/?minimal-henna,mehndi,hand,front-hand,negative-space,modern",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?henna,hand,front-hand,minimal,modern,clean,design",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,front-hand,negative-space,lines,pattern",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,front-hand,minimal,arc,design"
+    ],
+    "description": "Contemporary minimal design emphasizing negative space and clean arcs.",
+    "tags": ["minimal", "negative-space", "modern", "clean"],
+    "createdAt": "2026-01-03T10:00:00.000Z",
+    "views": 1325,
+    "likes": 338
+  },
+  {
+    "id": "13",
+    "title": "Rose Trail Back Hand",
+    "handSide": "back",
+    "difficulty": "easy",
+    "style": "floral",
+    "occasion": ["party", "festival"],
+    "timeMinutes": 19,
+    "image": "https://source.unsplash.com/900x675/?mehndi,henna,hand,back-hand,rose,floral,trail",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?henna,hand,back-hand,floral,rose,pattern,design",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,back-hand,rose,leafy,trail",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,back-hand,flower,rose,detail"
+    ],
+    "description": "Rose trail with delicate leaves—great for a quick back-hand statement.",
+    "tags": ["rose", "floral", "trail", "easy"],
+    "createdAt": "2025-12-26T10:00:00.000Z",
+    "views": 1100,
+    "likes": 250
+  },
+  {
+    "id": "14",
+    "title": "Indo-Arabic Fingers + Palm Front",
+    "handSide": "front",
+    "difficulty": "medium",
+    "style": "indo-arabic",
+    "occasion": ["eid", "party"],
+    "timeMinutes": 38,
+    "image": "https://source.unsplash.com/900x675/?indo-arabic-henna,mehndi,hand,front-hand,fingers,palm",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,front-hand,indo-arabic,fingers,design",
+      "https://source.unsplash.com/900x675/?henna,hand,front-hand,palm,indo-arabic,pattern,fusion",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,front-hand,finger,indo-arabic,detail"
+    ],
+    "description": "Indo-Arabic composition that balances detailed fingers with a light palm.",
+    "tags": ["indo-arabic", "fingers", "palm", "balanced"],
+    "createdAt": "2025-12-18T10:00:00.000Z",
+    "views": 1560,
+    "likes": 390
+  },
+  {
+    "id": "15",
+    "title": "Checker Mehendi Back Hand",
+    "handSide": "back",
+    "difficulty": "medium",
+    "style": "geometric",
+    "occasion": ["casual", "party"],
+    "timeMinutes": 30,
+    "image": "https://source.unsplash.com/900x675/?geometric-mehndi,henna,hand,back-hand,checker,pattern",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?henna,hand,back-hand,geometric,checker,grid,design",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,back-hand,pattern,geometric,lines",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,back-hand,geometric,pattern,shading"
+    ],
+    "description": "Geometric checker pattern with soft shading and clean border work.",
+    "tags": ["geometric", "checker", "grid", "pattern"],
+    "createdAt": "2025-12-10T10:00:00.000Z",
+    "views": 980,
+    "likes": 210
+  },
+  {
+    "id": "16",
+    "title": "Full Back Bridal Netting",
+    "handSide": "back",
+    "difficulty": "hard",
+    "style": "bridal",
+    "occasion": ["wedding"],
+    "timeMinutes": 80,
+    "image": "https://source.unsplash.com/900x675/?bridal-henna,mehndi,hand,back-hand,netting,intricate",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?henna,bridal,hand,back-hand,net,pattern,wedding",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,back-hand,bridal,dense,design",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,back-hand,bridal,floral,detail"
+    ],
+    "description": "Bridal netting with layered florals and dense finger detailing.",
+    "tags": ["bridal", "netting", "dense", "wedding"],
+    "createdAt": "2025-12-02T10:00:00.000Z",
+    "views": 2980,
+    "likes": 910
+  },
+  {
+    "id": "17",
+    "title": "Circular Mandala Back Hand",
+    "handSide": "back",
+    "difficulty": "easy",
+    "style": "minimal",
+    "occasion": ["festival", "casual"],
+    "timeMinutes": 17,
+    "image": "https://source.unsplash.com/900x675/?mehndi,henna,hand,back-hand,circular,mandala,minimal",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?henna,hand,back-hand,mandala,circle,minimal,design",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,back-hand,mandala,clean,pattern",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,back-hand,circular,mandala,detail"
+    ],
+    "description": "Simple circular mandala with a refined outline—easy and photogenic.",
+    "tags": ["mandala", "minimal", "circle", "easy"],
+    "createdAt": "2025-11-25T10:00:00.000Z",
+    "views": 1205,
+    "likes": 280
+  },
+  {
+    "id": "18",
+    "title": "Leafy Bracelet Back Hand",
+    "handSide": "back",
+    "difficulty": "easy",
+    "style": "arabic",
+    "occasion": ["party", "casual"],
+    "timeMinutes": 15,
+    "image": "https://source.unsplash.com/900x675/?arabic-henna,mehndi,hand,back-hand,leafy,bracelet",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?henna,hand,back-hand,leaf,bracelet,arabic,design",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,back-hand,wrist,leafy,pattern",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,back-hand,arabic,leaf,band"
+    ],
+    "description": "Arabic leafy bracelet with a clean wrist focus and light fingers.",
+    "tags": ["arabic", "bracelet", "leafy", "simple"],
+    "createdAt": "2025-11-18T10:00:00.000Z",
+    "views": 860,
+    "likes": 168
+  },
+  {
+    "id": "19",
+    "title": "Diagonal Floral Strip Front Hand",
+    "handSide": "front",
+    "difficulty": "medium",
+    "style": "floral",
+    "occasion": ["eid", "festival"],
+    "timeMinutes": 33,
+    "image": "https://source.unsplash.com/900x675/?mehndi,henna,hand,front-hand,floral,diagonal,strip",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?henna,hand,front-hand,floral,diagonal,pattern,design",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,front-hand,floral,strip,filler",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,front-hand,flower,diagonal,detail"
+    ],
+    "description": "A diagonal floral strip across the palm with airy filler motifs.",
+    "tags": ["floral", "diagonal", "strip", "festival"],
+    "createdAt": "2025-11-10T10:00:00.000Z",
+    "views": 1475,
+    "likes": 360
+  },
+  {
+    "id": "20",
+    "title": "Mehendi Ring Chain Front Hand",
+    "handSide": "front",
+    "difficulty": "easy",
+    "style": "minimal",
+    "occasion": ["party", "casual"],
+    "timeMinutes": 14,
+    "image": "https://source.unsplash.com/900x675/?mehndi,henna,hand,front-hand,ring,chain,minimal",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?henna,hand,front-hand,ring,chain,design,minimal",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,front-hand,bracelet,chain,pattern",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,front-hand,minimal,ring,detail"
+    ],
+    "description": "A ring-to-wrist chain pattern—minimal, elegant, and quick to draw.",
+    "tags": ["minimal", "ring", "chain", "modern"],
+    "createdAt": "2025-11-03T10:00:00.000Z",
+    "views": 1010,
+    "likes": 240
+  },
+  {
+    "id": "21",
+    "title": "Traditional Palm Fill Front Hand",
+    "handSide": "front",
+    "difficulty": "hard",
+    "style": "traditional",
+    "occasion": ["wedding", "festival"],
+    "timeMinutes": 70,
+    "image": "https://source.unsplash.com/900x675/?traditional-mehndi,henna,hand,front-hand,palm,dense",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?henna,hand,front-hand,traditional,palm,pattern,design",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,front-hand,classic,dense,detail",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,front-hand,traditional,intricate,palm"
+    ],
+    "description": "Traditional palm-heavy composition with dense motifs and classic fillers.",
+    "tags": ["traditional", "palm", "dense", "classic"],
+    "createdAt": "2025-10-25T10:00:00.000Z",
+    "views": 2750,
+    "likes": 810
+  },
+  {
+    "id": "22",
+    "title": "Geometric Diamonds Front Hand",
+    "handSide": "front",
+    "difficulty": "medium",
+    "style": "geometric",
+    "occasion": ["party", "festival"],
+    "timeMinutes": 32,
+    "image": "https://source.unsplash.com/900x675/?geometric-henna,mehndi,hand,front-hand,diamond,pattern",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?henna,hand,front-hand,geometric,diamonds,lines,design",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,front-hand,geometric,dot,pattern",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,front-hand,diamond,geometric,detail"
+    ],
+    "description": "Diamond geometry with thin borders and dot shading for a crisp finish.",
+    "tags": ["geometric", "diamonds", "lines", "dots"],
+    "createdAt": "2025-10-18T10:00:00.000Z",
+    "views": 1280,
+    "likes": 315
+  },
+  {
+    "id": "23",
+    "title": "Arabic Crescent Trail Back Hand",
+    "handSide": "back",
+    "difficulty": "easy",
+    "style": "arabic",
+    "occasion": ["eid", "festival"],
+    "timeMinutes": 18,
+    "image": "https://source.unsplash.com/900x675/?arabic-mehndi,henna,hand,back-hand,crescent,trail",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?henna,hand,back-hand,arabic,crescent,pattern,design",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,back-hand,trail,arabic,eid",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,back-hand,arabic,flow,crescent"
+    ],
+    "description": "Crescent-shaped Arabic trail with light finger accents and clean flow.",
+    "tags": ["arabic", "crescent", "trail", "eid"],
+    "createdAt": "2025-10-10T10:00:00.000Z",
+    "views": 1185,
+    "likes": 260
+  },
+  {
+    "id": "24",
+    "title": "Indo-Arabic Layered Back Hand",
+    "handSide": "back",
+    "difficulty": "hard",
+    "style": "indo-arabic",
+    "occasion": ["wedding", "party"],
+    "timeMinutes": 58,
+    "image": "https://source.unsplash.com/900x675/?indo-arabic-henna,mehndi,hand,back-hand,layered,intricate",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,back-hand,indo-arabic,pattern,design",
+      "https://source.unsplash.com/900x675/?henna,hand,back-hand,fusion,indo-arabic,detail,layer",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,back-hand,indo-arabic,intricate,texture"
+    ],
+    "description": "Layered Indo-Arabic textures with bold shapes and fine fillers.",
+    "tags": ["indo-arabic", "layered", "intricate", "party"],
+    "createdAt": "2025-10-02T10:00:00.000Z",
+    "views": 2105,
+    "likes": 640
+  },
+  {
+    "id": "25",
+    "title": "Simple Palm Corner Front Hand",
+    "handSide": "front",
+    "difficulty": "easy",
+    "style": "minimal",
+    "occasion": ["casual"],
+    "timeMinutes": 10,
+    "image": "https://source.unsplash.com/900x675/?minimal-mehndi,henna,hand,front-hand,palm-corner,small",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?henna,hand,front-hand,minimal,small,corner,design",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,front-hand,tiny,pattern,minimal",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,front-hand,corner,clean,quick"
+    ],
+    "description": "Tiny palm-corner mehendi with minimalist lines and a neat finish.",
+    "tags": ["minimal", "corner", "tiny", "quick"],
+    "createdAt": "2025-09-25T10:00:00.000Z",
+    "views": 640,
+    "likes": 120
+  },
+  {
+    "id": "26",
+    "title": "Floral Mesh Back Hand",
+    "handSide": "back",
+    "difficulty": "medium",
+    "style": "floral",
+    "occasion": ["festival", "party"],
+    "timeMinutes": 42,
+    "image": "https://source.unsplash.com/900x675/?mehndi,henna,hand,back-hand,floral,mesh,lattice",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?henna,hand,back-hand,floral,lattice,pattern,design",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,back-hand,flower,mesh,detail",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,back-hand,floral,net,pattern"
+    ],
+    "description": "Floral mesh with soft lattice and petal clusters around the center.",
+    "tags": ["floral", "mesh", "lattice", "medium"],
+    "createdAt": "2025-09-18T10:00:00.000Z",
+    "views": 1450,
+    "likes": 355
+  },
+  {
+    "id": "27",
+    "title": "Bridal Finger Focus Front Hand",
+    "handSide": "front",
+    "difficulty": "hard",
+    "style": "bridal",
+    "occasion": ["wedding"],
+    "timeMinutes": 65,
+    "image": "https://source.unsplash.com/900x675/?bridal-henna,mehndi,hand,front-hand,fingers,dense",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?henna,bridal,hand,front-hand,fingers,intricate,design",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,front-hand,bridal,detail,finger",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,front-hand,wedding,bridal,pattern"
+    ],
+    "description": "Bridal look focused on fingers with dense fillers and balanced palm motifs.",
+    "tags": ["bridal", "fingers", "dense", "wedding"],
+    "createdAt": "2025-09-10T10:00:00.000Z",
+    "views": 2650,
+    "likes": 840
+  },
+  {
+    "id": "28",
+    "title": "Geometric Arc Bands Back Hand",
+    "handSide": "back",
+    "difficulty": "easy",
+    "style": "geometric",
+    "occasion": ["casual", "party"],
+    "timeMinutes": 16,
+    "image": "https://source.unsplash.com/900x675/?geometric-henna,mehndi,hand,back-hand,arc,bands,pattern",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?henna,hand,back-hand,geometric,arcs,lines,design",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,back-hand,geometric,bands,pattern",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,back-hand,geometric,symmetry,detail"
+    ],
+    "description": "Arc band geometry that frames the back-hand area with clean symmetry.",
+    "tags": ["geometric", "bands", "arcs", "easy"],
+    "createdAt": "2025-09-02T10:00:00.000Z",
+    "views": 905,
+    "likes": 200
+  },
+  {
+    "id": "29",
+    "title": "Festival Floral + Dots Front Hand",
+    "handSide": "front",
+    "difficulty": "medium",
+    "style": "floral",
+    "occasion": ["festival", "eid"],
+    "timeMinutes": 36,
+    "image": "https://source.unsplash.com/900x675/?mehndi,henna,hand,front-hand,floral,dots,festival",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?henna,hand,front-hand,floral,dot,pattern,design",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,front-hand,flower,dots,detail",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,front-hand,festival,floral,gradient"
+    ],
+    "description": "Festival-ready florals with dot gradients and airy spacing near the wrist.",
+    "tags": ["floral", "dots", "festival", "gradient"],
+    "createdAt": "2025-08-25T10:00:00.000Z",
+    "views": 1605,
+    "likes": 430
+  },
+  {
+    "id": "30",
+    "title": "Traditional Wrist Cuff Back Hand",
+    "handSide": "back",
+    "difficulty": "medium",
+    "style": "traditional",
+    "occasion": ["eid", "party", "festival"],
+    "timeMinutes": 44,
+    "image": "https://source.unsplash.com/900x675/?traditional-mehndi,henna,hand,back-hand,wrist,cuff,border",
+    "gallery": [
+      "https://source.unsplash.com/900x675/?henna,hand,back-hand,wrist,cuff,traditional,design",
+      "https://source.unsplash.com/900x675/?mehndi,henna,hand,back-hand,border,wrist,pattern",
+      "https://source.unsplash.com/900x675/?henna,mehndi,hand,back-hand,traditional,cuff,detail"
+    ],
+    "description": "Traditional wrist cuff design with neat borders and detailed fillers.",
+    "tags": ["traditional", "cuff", "wrist", "border"],
+    "createdAt": "2025-08-18T10:00:00.000Z",
+    "views": 1710,
+    "likes": 402
+  }
+]
